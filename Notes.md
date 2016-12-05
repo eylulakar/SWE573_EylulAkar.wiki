@@ -1,0 +1,3 @@
+### Physical Activities reference
+The compendium of Physical Activities Tracking guide by b. e. ainsworth
+http://prevention.sph.sc.edu/tools/docs/documents_compendium.pdf
